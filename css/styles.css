@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+header, footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.main {
+    width: 90%;
+    margin: 25px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+th {
+    background-color: #444;
+    color: white;
+}
+
+.quote {
+    font-style: italic;
+}
+
+td img {
+    border-radius: 10px;
+}
+
+.center {
+    text-align: center;
+}
