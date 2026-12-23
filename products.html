@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Products | Meech Streetwear</title>
+  <meta name="description" content="Browse six pieces from Drop 001, check prices and fits, and enquire about a specific item.">
+  <meta name="keywords" content="Meech Streetwear, Drop 001, streetwear, hoodies, T-shirts, utility cargo trousers">
+  <link rel="icon" href="assets/tag.svg" type="image/svg+xml">
+  <!-- Bootstrap 4 sets up the grid. Our stylesheet sets the brand colours and layout. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;display=swap">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a href="#main" class="sr-only sr-only-focusable bg-white p-2">Skip to content</a>
+  <header class="bg-olive">
+    <nav class="container navbar navbar-expand-md navbar-dark px-0" aria-label="Main navigation">
+      <a class="navbar-brand wordmark mr-0" href="index.html" aria-label="Meech Streetwear home">meech</a>
+      <!-- Bootstrap button that opens and closes the mobile navigation -->
+      <button type="button" class="navbar-toggler order-2 border-0 pr-0" data-toggle="collapse" data-target="#main-menu" aria-label="Menu" aria-controls="main-menu" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse order-3 order-md-0 justify-content-center" id="main-menu">
+        <ul class="navbar-nav">
+          <li class="nav-item mx-lg-2"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item mx-lg-2"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item mx-lg-2"><a class="nav-link" href="team.html">Team</a></li>
+          <li class="nav-item mx-lg-2"><a class="nav-link" href="products.html" aria-current="page">Products</a></li>
+          <li class="nav-item mx-lg-2"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item mx-lg-2"><a class="nav-link" href="contact.html">Enquire</a></li>
+        </ul>
+      </div>
+      <a href="products.html#saved" class="wishlist text-white ml-auto text-right py-2" aria-label="Wishlist">
+        <img src="assets/heart.svg" width="22" height="22" alt=""><span class="saved-count badge badge-light ml-1" hidden></span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="container my-4 my-lg-5" id="main">
+    <div class="d-flex align-items-center justify-content-between mb-4">
+      <h1 class="mb-0">Products</h1>
+      <a class="saved-link font-weight-bold" href="#saved">Wishlist</a>
+    </div>
+    <div class="nav nav-pills nav-justified filters" role="group" aria-label="Filter products">
+      <button type="button" class="nav-link active" data-filter="all" aria-pressed="true">All</button>
+      <!-- Desktop and tablet category filters -->
+      <button type="button" class="nav-link d-none d-md-block" data-filter="hoodies" aria-pressed="false">Hoodies</button>
+      <button type="button" class="nav-link d-none d-md-block" data-filter="t-shirts" aria-pressed="false">T-shirts</button>
+      <button type="button" class="nav-link d-none d-md-block" data-filter="cargos" aria-pressed="false">Cargos</button>
+
+      <!-- Mobile category filters -->
+      <button type="button" class="nav-link d-md-none" data-filter="tops" aria-pressed="false">Tops</button>
+      <button type="button" class="nav-link d-md-none" data-filter="bottoms" aria-pressed="false">Bottoms</button>
+    </div>
+    <div class="d-md-none mobile-campaign mt-3">
+      <div id="products-carousel" class="carousel slide" data-ride="carousel" aria-label="Collection photos">
+        <!-- Bootstrap marks the current list item as active. Buttons support keyboard use. -->
+        <ol class="carousel-indicators">
+          <li class="active">
+            <button type="button" data-target="#products-carousel" data-slide-to="0" aria-label="Photo 1"></button>
+          </li>
+          <li>
+            <button type="button" data-target="#products-carousel" data-slide-to="1" aria-label="Photo 2"></button>
+          </li>
+          <li>
+            <button type="button" data-target="#products-carousel" data-slide-to="2" aria-label="Photo 3"></button>
+          </li>
+        </ol>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/campaign.webp" alt="Meech Streetwear models" class="d-block w-100">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/riverside.webp" alt="Olive work jacket" class="d-block w-100">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/studio.webp" alt="Meech clothing collection" class="d-block w-100">
+          </div>
+        </div>
+        <button type="button" class="carousel-control-prev border-0 bg-transparent" data-target="#products-carousel" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous image</span>
+        </button>
+        <button type="button" class="carousel-control-next border-0 bg-transparent" data-target="#products-carousel" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next image</span>
+        </button>
+      </div>
+    </div>
+    <h2 class="collection-title h4 mt-4 mb-0">Browse collections</h2>
+    <p role="status" class="sr-only" id="result-count"></p>
+    <div class="row">
+      <div class="col-6 col-md-4 product mt-4" data-item="hoodie" data-groups="tops hoodies">
+        <article class="d-flex flex-column h-100 position-relative">
+          <button type="button" class="product-photo w-100 p-0 border-0 position-relative overflow-hidden" aria-label="View Heavyweight Hoodie" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog">
+            <img src="assets/hoodie.webp" alt="Heavyweight Hoodie" class="img-fluid w-100" width="504" height="504">
+            <span class="description d-none d-md-block position-absolute text-white text-left p-3">Washed black pullover with dropped shoulders, a roomy hood and a kangaroo pocket.</span>
+          </button>
+          <div class="d-md-flex justify-content-between align-items-baseline my-2 my-md-3">
+            <h3 class="h5 mb-1">Heavyweight Hoodie</h3>
+            <span class="price font-weight-bold ml-md-2">£55</span>
+          </div>
+          <div class="d-flex mt-auto">
+            <button class="btn btn-outline-dark flex-fill" type="button" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog" aria-label="View details for Heavyweight Hoodie">View details</button>
+            <button class="btn btn-outline-dark save ml-2" disabled type="button" aria-disabled="true" title="Saving is currently unavailable" aria-pressed="false" aria-label="Save Heavyweight Hoodie"><img src="assets/heart.svg" width="22" height="22" alt=""><span class="d-none d-md-inline ml-1">Save</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 product mt-4" data-item="tee" data-groups="tops t-shirts">
+        <article class="d-flex flex-column h-100 position-relative">
+          <button type="button" class="product-photo w-100 p-0 border-0 position-relative overflow-hidden" aria-label="View Boxy Crew Tee" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog">
+            <img src="assets/tee.webp" alt="Boxy Crew Tee" class="img-fluid w-100" width="504" height="504">
+            <span class="description d-none d-md-block position-absolute text-white text-left p-3">Ivory cotton tee with a wide body, elbow-length sleeves and olive chest embroidery.</span>
+          </button>
+          <div class="d-md-flex justify-content-between align-items-baseline my-2 my-md-3">
+            <h3 class="h5 mb-1">Boxy Crew Tee</h3>
+            <span class="price font-weight-bold ml-md-2">£28</span>
+          </div>
+          <div class="d-flex mt-auto">
+            <button class="btn btn-outline-dark flex-fill" type="button" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog" aria-label="View details for Boxy Crew Tee">View details</button>
+            <button class="btn btn-outline-dark save ml-2" disabled type="button" aria-disabled="true" title="Saving is currently unavailable" aria-pressed="false" aria-label="Save Boxy Crew Tee"><img src="assets/heart.svg" width="22" height="22" alt=""><span class="d-none d-md-inline ml-1">Save</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 product mt-4" data-item="cargo" data-groups="bottoms cargos">
+        <article class="d-flex flex-column h-100 position-relative">
+          <button type="button" class="product-photo w-100 p-0 border-0 position-relative overflow-hidden" aria-label="View Utility Cargo" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog">
+            <img src="assets/cargo.webp" alt="Utility Cargo" class="img-fluid w-100" width="504" height="504">
+            <span class="description d-none d-md-block position-absolute text-white text-left p-3">Olive cargo trousers with a loose straight leg and deep flap pockets at the thigh.</span>
+          </button>
+          <div class="d-md-flex justify-content-between align-items-baseline my-2 my-md-3">
+            <h3 class="h5 mb-1">Utility Cargo</h3>
+            <span class="price font-weight-bold ml-md-2">£62</span>
+          </div>
+          <div class="d-flex mt-auto">
+            <button class="btn btn-outline-dark flex-fill" type="button" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog" aria-label="View details for Utility Cargo">View details</button>
+            <button class="btn btn-outline-dark save ml-2" disabled type="button" aria-disabled="true" title="Saving is currently unavailable" aria-pressed="false" aria-label="Save Utility Cargo"><img src="assets/heart.svg" width="22" height="22" alt=""><span class="d-none d-md-inline ml-1">Save</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 product mt-4" data-item="jacket" data-groups="tops">
+        <article class="d-flex flex-column h-100 position-relative">
+          <button type="button" class="product-photo w-100 p-0 border-0 position-relative overflow-hidden" aria-label="View Canvas Work Jacket" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog">
+            <img src="assets/jacket.webp" alt="Canvas Work Jacket" class="img-fluid w-100" width="504" height="504">
+            <span class="description d-none d-md-block position-absolute text-white text-left p-3">An olive zip jacket with a contrast corduroy collar and two square patch pockets.</span>
+          </button>
+          <div class="d-md-flex justify-content-between align-items-baseline my-2 my-md-3">
+            <h3 class="h5 mb-1">Canvas Work Jacket</h3>
+            <span class="price font-weight-bold ml-md-2">£75</span>
+          </div>
+          <div class="d-flex mt-auto">
+            <button class="btn btn-outline-dark flex-fill" type="button" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog" aria-label="View details for Canvas Work Jacket">View details</button>
+            <button class="btn btn-outline-dark save ml-2" disabled type="button" aria-disabled="true" title="Saving is currently unavailable" aria-pressed="false" aria-label="Save Canvas Work Jacket"><img src="assets/heart.svg" width="22" height="22" alt=""><span class="d-none d-md-inline ml-1">Save</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 product mt-4" data-item="joggers" data-groups="bottoms">
+        <article class="d-flex flex-column h-100 position-relative">
+          <button type="button" class="product-photo w-100 p-0 border-0 position-relative overflow-hidden" aria-label="View Fleece Joggers" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog">
+            <img src="assets/joggers.webp" alt="Fleece Joggers" class="img-fluid w-100" width="504" height="504">
+            <span class="description d-none d-md-block position-absolute text-white text-left p-3">Charcoal joggers with a drawstring waist, relaxed fit and ribbed ankle cuffs.</span>
+          </button>
+          <div class="d-md-flex justify-content-between align-items-baseline my-2 my-md-3">
+            <h3 class="h5 mb-1">Fleece Joggers</h3>
+            <span class="price font-weight-bold ml-md-2">£42</span>
+          </div>
+          <div class="d-flex mt-auto">
+            <button class="btn btn-outline-dark flex-fill" type="button" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog" aria-label="View details for Fleece Joggers">View details</button>
+            <button class="btn btn-outline-dark save ml-2" disabled type="button" aria-disabled="true" title="Saving is currently unavailable" aria-pressed="false" aria-label="Save Fleece Joggers"><img src="assets/heart.svg" width="22" height="22" alt=""><span class="d-none d-md-inline ml-1">Save</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-4 product mt-4" data-item="jeans" data-groups="bottoms">
+        <article class="d-flex flex-column h-100 position-relative">
+          <button type="button" class="product-photo w-100 p-0 border-0 position-relative overflow-hidden" aria-label="View Loose Fit Jeans" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog">
+            <img src="assets/jeans.webp" alt="Loose Fit Jeans" class="img-fluid w-100" width="504" height="504">
+            <span class="description d-none d-md-block position-absolute text-white text-left p-3">Stonewashed blue denim with a mid-rise waist and a loose leg that sits over your trainers.</span>
+          </button>
+          <div class="d-md-flex justify-content-between align-items-baseline my-2 my-md-3">
+            <h3 class="h5 mb-1">Loose Fit Jeans</h3>
+            <span class="price font-weight-bold ml-md-2">£58</span>
+          </div>
+          <div class="d-flex mt-auto">
+            <button class="btn btn-outline-dark flex-fill" type="button" data-toggle="modal" data-target="#quick-view" aria-haspopup="dialog" aria-label="View details for Loose Fit Jeans">View details</button>
+            <button class="btn btn-outline-dark save ml-2" disabled type="button" aria-disabled="true" title="Saving is currently unavailable" aria-pressed="false" aria-label="Save Loose Fit Jeans"><img src="assets/heart.svg" width="22" height="22" alt=""><span class="d-none d-md-inline ml-1">Save</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="empty my-4" hidden>
+      <p>Your wishlist is empty. Saving is currently unavailable.</p>
+      <a class="btn btn-primary" href="#all">Browse all products</a>
+    </div>
+  </main>
+
+  <!-- Each product opens the same Bootstrap modal. The selected card supplies its details. -->
+  <div class="modal fade" id="quick-view" tabindex="-1" aria-labelledby="piece-name" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0">
+        <div class="row no-gutters align-items-center">
+          <button type="button" class="close position-absolute bg-white p-2" data-dismiss="modal" aria-label="Close details">&times;</button>
+          <div class="col-md-6"><img class="w-100" src="assets/hoodie.webp" alt=""></div>
+          <div class="col-md-6 p-4">
+            <p class="eyebrow">Drop 001</p>
+            <h2 id="piece-name">Product details</h2>
+            <p class="piece-price font-weight-bold h5 mb-3"></p>
+            <p class="piece-description"></p>
+            <p>Sizes XS – XXL · <a href="services.html#sizing">Size guide</a></p>
+            <a class="btn btn-primary btn-block enquire" href="contact.html">Enquire about this item</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-olive mt-auto py-3">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="wordmark text-white" aria-label="Meech home">meech</a>
+      <div class="social d-flex align-items-center flex-wrap">
+        <a class="mr-3" href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="assets/instagram.svg" width="22" height="22" alt=""></a>
+        <a class="ml-3" href="https://www.tiktok.com/" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="assets/tiktok.svg" width="22" height="22" alt=""></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Load jQuery first. The Bootstrap 4 bundle includes Popper. -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+  <script src="js/site.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
