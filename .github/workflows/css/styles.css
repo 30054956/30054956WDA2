@@ -1,0 +1,89 @@
+/* Meech colours and type. Bootstrap handles the grid and spacing. */
+:root {
+  --olive: #4b5a42;
+  --dark-olive: #34402e;
+  --canvas: #efe9dc;
+  --paper: #fbfaf6;
+}
+body { background: var(--paper); color: #20221f; font-family: Arial, sans-serif; }
+.container { max-width: 1400px; width: 92%; }
+h1, h2, h3, .categories span, .countdown b { font-family: Oswald, "Arial Narrow", sans-serif; }
+h1 { font-size: clamp(2.25rem, 4vw, 3.8rem); }
+h2 { font-size: clamp(1.6rem, 2.2vw, 2.1rem); }
+a, a:hover { color: var(--dark-olive); }
+p a, .saved-link { text-decoration: underline; }
+button:focus-visible, a:focus-visible { outline: 3px solid #a56920; outline-offset: 2px; }
+.bg-olive { background: var(--olive); }
+.bg-canvas, .topics, .accordion button { background: var(--canvas); }
+.text-olive, .eyebrow { color: var(--olive); }
+.btn, label, .nav-pills { font-weight: 600; }
+.btn-primary, .nav-pills .nav-link.active { color: white; background: var(--olive); border-color: var(--olive); }
+.btn-primary, .form-group input, .custom-select, .form-actions .btn { min-height: 46px; }
+.btn-primary { padding: .75rem 1rem; }
+.btn-primary:hover, .btn-primary:focus, .btn-primary:not(:disabled):not(.disabled):active {
+  color: white; background: var(--dark-olive); border-color: var(--dark-olive);
+}
+.form-control, .custom-select { background-color: #f5f2e9; border-color: #97998e; }
+.invalid-feedback { color: #a1222b; }
+
+/* Shared navigation and footer */
+.wordmark { font: 900 2rem/1.3 Arial, sans-serif; letter-spacing: -.075em; }
+.navbar-brand, .wishlist { width: 108px; }
+.navbar-dark .navbar-nav .nav-link, footer a, footer a:hover { color: white; }
+.nav-link[aria-current], .navbar-nav .nav-link:hover { text-decoration: underline; text-underline-offset: 6px; }
+.bg-olive img { filter: brightness(0) invert(1); }
+.bg-olive a:focus-visible, .bg-olive button:focus-visible { outline-color: white; }
+
+/* Collection photography, staff portraits and carousel */
+.carousel-item img, .portrait, .about-photo, .categories img, .featured-photo { object-fit: cover; }
+.carousel-item img { aspect-ratio: 1.5; min-height: clamp(330px, 32vw, 500px); object-position: center top; }
+.carousel-item:last-child img { object-position: center 43%; }
+.carousel-indicators li { position: relative; }
+.carousel-indicators button { position: absolute; inset: -10px 0; width: 100%; border: 0; background: transparent; }
+.carousel-control-prev-icon, .carousel-control-next-icon { filter: drop-shadow(0 1px 3px #222); }
+.headline { font-size: clamp(2.6rem, 5.2vw, 5.25rem); line-height: 1.1; letter-spacing: -.035em; }
+.eyebrow { font-weight: bold; text-transform: uppercase; letter-spacing: .18em; }
+.countdown { max-width: 365px; }
+.countdown b { font-size: clamp(1.3rem, 1.9vw, 2rem); }
+.categories img, .featured-photo { aspect-ratio: 2; }
+.categories span { bottom: 0; left: 0; font-size: 1.6rem; background: linear-gradient(transparent, #111b); }
+.about-photo { max-height: 650px; object-position: 37% center; }
+.portrait { aspect-ratio: 1.9; object-position: center 9%; }
+
+/* Products and service topics */
+.filters, .topics { gap: .75rem; }
+.nav-pills .nav-link { padding: .8rem .4rem; border: 1px solid var(--olive); color: var(--dark-olive); background: var(--paper); }
+.filters .nav-link { flex: 1; background: var(--canvas); }
+.product .btn { padding: .55rem; font-size: .92rem; }
+.save img { width: 19px; height: 19px; }
+.save[aria-pressed="true"] { background: var(--canvas); }
+.description { inset: auto 0 0; background: #1f231deb; transform: translateY(100%); transition: transform .25s; }
+.product-photo:hover .description, .product-photo:focus .description { transform: translateY(0); }
+.modal .close { top: 0; right: 0; z-index: 1; opacity: 1; }
+.accordion button { font: 500 1.35rem Oswald, sans-serif; }
+.accordion button::after { content: "+"; margin-left: 1rem; }
+.accordion button[aria-expanded="true"]::after { content: "−"; }
+
+/* Phone layout below Bootstrap's md breakpoint */
+@media (max-width: 767.98px) {
+  .container { width: 100%; }
+  .navbar.container { width: calc(100% - 30px); }
+  .wishlist { width: auto; }
+  .campaign-copy { display: contents; }
+  .headline { order: -1; padding: 0 15px; font-size: clamp(2rem, 9vw, 3rem); }
+  .campaign-copy > :not(.headline) { margin-inline: 15px; width: calc(100% - 30px); }
+  .carousel-item img { min-height: 0; border-radius: .4rem; }
+  .mobile-campaign img { aspect-ratio: 1.85; }
+  .carousel-indicators { position: static; margin: 0; height: 40px; align-items: center; }
+  .carousel-indicators li { background: var(--olive); }
+  .carousel-control-next, .carousel-control-prev { bottom: 40px; }
+  .portrait { aspect-ratio: 1.75; }
+  .about-photo { aspect-ratio: 1.3; }
+  .filters, .topics { gap: .5rem; }
+  .topics { display: grid; grid-template-columns: 1fr 1fr; background: none; }
+  .product .save { position: absolute; top: 5px; right: 5px; border-radius: 50%; background: var(--paper); opacity: 1; border: 0; }
+  .modal img { max-height: 35vh; object-fit: contain; background: var(--canvas); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .description { transition: none; }
+}
